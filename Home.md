@@ -70,3 +70,5 @@ Take [FC back-end](https://github.com/Skyscanner/connect-backend) as an example:
 
 10. Go to your [origin](https://github.com/manyan/connect-backend), you will see the new branch has been created, and there is a button to create the **pull request** which will merge your change back to master if code-review is ok:
   ![compare & pull request](https://github.com/manyan/git-workflow/blob/master/pull_request.png)
+
+11. Ask for a code-review, if everything goes ok, click the merge button, **DONE**
